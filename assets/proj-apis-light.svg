@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="178" viewBox="0 0 420 178" role="img" aria-label="Production REST API Suite — Backend services, auth &amp; API integrations built and tested with Postman during WeXR.">
+  <title>Production REST API Suite — Backend services, auth &amp; API integrations built and tested with Postman during WeXR.</title>
+  <defs>
+    <linearGradient id="pc-grad-04-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d7a00" stop-opacity="0.05" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="pc-clip-04-light">
+      <rect x="1" y="1" width="418" height="176" rx="14" />
+    </clipPath>
+    </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    
+    @keyframes blinkC { 0%,48%{opacity:1} 52%,100%{opacity:0} }
+    @keyframes driftC { 0%,100%{transform:translateX(0px)} 50%{transform:translateX(6px)} }
+    @keyframes spinSlow { 0%{transform:rotate(0deg)} 100%{transform:rotate(360deg)} }
+    @keyframes radarPing { 0%{transform:scale(0.8);opacity:0.85} 100%{transform:scale(1.65);opacity:0} }
+    @keyframes packetRun {
+      0%   { transform: translateX(0px); opacity: 0; }
+      15%  { opacity: 1; }
+      85%  { opacity: 1; }
+      100% { transform: translateX(46px); opacity: 0; }
+    }
+    @keyframes livePulse { 0%,100%{opacity:1} 50%{opacity:0.35} }
+    @keyframes nodeGlow { 0%,100%{opacity:0.45} 50%{opacity:1} }
+    .blinkC { animation: blinkC 1.05s steps(1,end) infinite; }
+    .driftC { animation: driftC 4.5s ease-in-out infinite; }
+    .spinS  { transform-box: fill-box; transform-origin: center; animation: spinSlow 14s linear infinite; }
+    .radar  { transform-box: fill-box; transform-origin: center; animation: radarPing 2.6s ease-out infinite; }
+    .pkt    { animation: packetRun 2.2s ease-in-out infinite; }
+    .liveP  { animation: livePulse 2s ease-in-out infinite; }
+    .ng1    { animation: nodeGlow 2.4s ease-in-out infinite; }
+    .ng2    { animation: nodeGlow 2.4s ease-in-out 0.8s infinite; }
+    .ng3    { animation: nodeGlow 2.4s ease-in-out 1.6s infinite; }
+    
+  </style>
+  
+    <g clip-path="url(#pc-clip-04-light)">
+      <rect x="0" y="0" width="420" height="178" fill="#ffffff" />
+      <rect x="0" y="0" width="420" height="178" fill="url(#pc-grad-04-light)" />
+      <rect x="22" y="1" width="52" height="2" rx="1" fill="#3d7a00" opacity="0.85" />
+
+      <text x="22" y="32" class="mono" font-size="11" font-weight="700" fill="#3d7a00" letter-spacing="1">04</text>
+
+      <rect x="307.6" y="18" width="92.4" height="22" rx="11" fill="#f1f1ea" stroke="#d6d6ca" stroke-width="1" />
+      
+      <text x="353.8" y="32.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#52525b" letter-spacing="0.4">INTERNSHIP ↗</text>
+
+      <text x="22" y="69" class="sans" font-size="17" font-weight="700" fill="#0b0b0d" letter-spacing="-0.3">Production REST API Suite</text>
+      <text x="22" y="92" class="sans" font-size="11.8" fill="#52525b">Backend services, auth &amp; API integrations</text>
+      <text x="22" y="109" class="sans" font-size="11.8" fill="#52525b">built and tested with Postman during WeXR.</text>
+
+      
+        <g transform="translate(306, 46)">
+          <rect x="0" y="0" width="92" height="58" rx="8" fill="#f4f4ee" stroke="#c4c4b6" stroke-width="1" />
+          <text x="10" y="18" class="mono" font-size="7.5" font-weight="700" fill="#52525b">REQ</text>
+          <text x="82" y="18" text-anchor="end" class="mono" font-size="7.5" font-weight="700" fill="#3d7a00">200 OK</text>
+          <line x1="18" y1="33" x2="74" y2="33" stroke="#c4c4b6" stroke-width="1.5" stroke-dasharray="3 3" />
+          <circle cx="18" cy="33" r="3.5" fill="#52525b" />
+          <circle cx="74" cy="33" r="3.5" fill="#3d7a00" />
+          <circle class="pkt" cx="21" cy="33" r="3.2" fill="#3d7a00" />
+          <text x="46" y="50" text-anchor="middle" class="mono" font-size="6.8" fill="#71717a">REST · JSON</text>
+        </g>
+      
+        <rect x="22" y="138" width="59.4" height="22" rx="6" fill="#f1f1ea" stroke="#d6d6ca" stroke-width="1" />
+        <text x="51.7" y="152.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="600" fill="#18181b">Laravel</text>
+        <rect x="87.4" y="138" width="40.8" height="22" rx="6" fill="#f1f1ea" stroke="#d6d6ca" stroke-width="1" />
+        <text x="107.80000000000001" y="152.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="600" fill="#18181b">MERN</text>
+        <rect x="134.2" y="138" width="40.8" height="22" rx="6" fill="#f1f1ea" stroke="#d6d6ca" stroke-width="1" />
+        <text x="154.6" y="152.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="600" fill="#18181b">REST</text>
+        <rect x="181.0" y="138" width="59.4" height="22" rx="6" fill="#f1f1ea" stroke="#d6d6ca" stroke-width="1" />
+        <text x="210.7" y="152.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="600" fill="#18181b">Postman</text>
+    </g>
+    <rect x="0.75" y="0.75" width="418.5" height="176.5" rx="14" fill="none" stroke="#dadad0" stroke-width="1.2" />
+    
+</svg>

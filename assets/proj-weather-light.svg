@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="178" viewBox="0 0 420 178" role="img" aria-label="Weather Now — Animated canvas weather app powered by Open-Meteo APIs &amp; IP geolocation fallbacks.">
+  <title>Weather Now — Animated canvas weather app powered by Open-Meteo APIs &amp; IP geolocation fallbacks.</title>
+  <defs>
+    <linearGradient id="pc-grad-02-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d7a00" stop-opacity="0.05" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="pc-clip-02-light">
+      <rect x="1" y="1" width="418" height="176" rx="14" />
+    </clipPath>
+    </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    
+    @keyframes blinkC { 0%,48%{opacity:1} 52%,100%{opacity:0} }
+    @keyframes driftC { 0%,100%{transform:translateX(0px)} 50%{transform:translateX(6px)} }
+    @keyframes spinSlow { 0%{transform:rotate(0deg)} 100%{transform:rotate(360deg)} }
+    @keyframes radarPing { 0%{transform:scale(0.8);opacity:0.85} 100%{transform:scale(1.65);opacity:0} }
+    @keyframes packetRun {
+      0%   { transform: translateX(0px); opacity: 0; }
+      15%  { opacity: 1; }
+      85%  { opacity: 1; }
+      100% { transform: translateX(46px); opacity: 0; }
+    }
+    @keyframes livePulse { 0%,100%{opacity:1} 50%{opacity:0.35} }
+    @keyframes nodeGlow { 0%,100%{opacity:0.45} 50%{opacity:1} }
+    .blinkC { animation: blinkC 1.05s steps(1,end) infinite; }
+    .driftC { animation: driftC 4.5s ease-in-out infinite; }
+    .spinS  { transform-box: fill-box; transform-origin: center; animation: spinSlow 14s linear infinite; }
+    .radar  { transform-box: fill-box; transform-origin: center; animation: radarPing 2.6s ease-out infinite; }
+    .pkt    { animation: packetRun 2.2s ease-in-out infinite; }
+    .liveP  { animation: livePulse 2s ease-in-out infinite; }
+    .ng1    { animation: nodeGlow 2.4s ease-in-out infinite; }
+    .ng2    { animation: nodeGlow 2.4s ease-in-out 0.8s infinite; }
+    .ng3    { animation: nodeGlow 2.4s ease-in-out 1.6s infinite; }
+    
+  </style>
+  
+    <g clip-path="url(#pc-clip-02-light)">
+      <rect x="0" y="0" width="420" height="178" fill="#ffffff" />
+      <rect x="0" y="0" width="420" height="178" fill="url(#pc-grad-02-light)" />
+      <rect x="22" y="1" width="52" height="2" rx="1" fill="#3d7a00" opacity="0.85" />
+
+      <text x="22" y="32" class="mono" font-size="11" font-weight="700" fill="#3d7a00" letter-spacing="1">02</text>
+
+      <rect x="309.8" y="18" width="90.2" height="22" rx="11" fill="#3d7a0014" stroke="#3d7a0048" stroke-width="1" />
+      <circle class="liveP" cx="320.8" cy="29" r="3" fill="#3d7a00" />
+      <text x="328.8" y="32.5" text-anchor="start" class="mono" font-size="9" font-weight="700" fill="#3d7a00" letter-spacing="0.4">LIVE DEMO ↗</text>
+
+      <text x="22" y="69" class="sans" font-size="17" font-weight="700" fill="#0b0b0d" letter-spacing="-0.3">Weather Now</text>
+      <text x="22" y="92" class="sans" font-size="11.8" fill="#52525b">Animated canvas weather app powered by</text>
+      <text x="22" y="109" class="sans" font-size="11.8" fill="#52525b">Open-Meteo APIs &amp; IP geolocation fallbacks.</text>
+
+      
+        <g transform="translate(306, 46)">
+          <rect x="0" y="0" width="92" height="58" rx="8" fill="#f4f4ee" stroke="#c4c4b6" stroke-width="1" />
+          <circle class="radar" cx="30" cy="24" r="10" fill="none" stroke="#3d7a00" stroke-width="1" />
+          <circle cx="30" cy="24" r="7.5" fill="#3d7a00" opacity="0.9" />
+          <g class="spinS">
+            <line x1="30" y1="11" x2="30" y2="14" stroke="#3d7a00" stroke-width="1.4" stroke-linecap="round" />
+            <line x1="30" y1="34" x2="30" y2="37" stroke="#3d7a00" stroke-width="1.4" stroke-linecap="round" />
+            <line x1="17" y1="24" x2="20" y2="24" stroke="#3d7a00" stroke-width="1.4" stroke-linecap="round" />
+            <line x1="40" y1="24" x2="43" y2="24" stroke="#3d7a00" stroke-width="1.4" stroke-linecap="round" />
+          </g>
+          <g class="driftC">
+            <path d="M40 39 h26 a7 7 0 0 0 0 -14 a9 9 0 0 0 -17 -2 a6 6 0 0 0 -9 16 z" fill="#f1f1ea" stroke="#c4c4b6" stroke-width="1.2" />
+          </g>
+          <text x="84" y="51" text-anchor="end" class="mono" font-size="7.5" font-weight="600" fill="#3d7a00">24°C</text>
+        </g>
+      
+        <rect x="22" y="138" width="53.2" height="22" rx="6" fill="#f1f1ea" stroke="#d6d6ca" stroke-width="1" />
+        <text x="48.6" y="152.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="600" fill="#18181b">Canvas</text>
+        <rect x="81.2" y="138" width="78.0" height="22" rx="6" fill="#f1f1ea" stroke="#d6d6ca" stroke-width="1" />
+        <text x="120.2" y="152.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="600" fill="#18181b">Open-Meteo</text>
+        <rect x="165.2" y="138" width="59.4" height="22" rx="6" fill="#f1f1ea" stroke="#d6d6ca" stroke-width="1" />
+        <text x="194.89999999999998" y="152.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="600" fill="#18181b">Geo API</text>
+    </g>
+    <rect x="0.75" y="0.75" width="418.5" height="176.5" rx="14" fill="none" stroke="#dadad0" stroke-width="1.2" />
+    
+</svg>

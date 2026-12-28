@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="310" viewBox="0 0 860 310" role="img" aria-label="Vansh Tomar — VT-OS 3.0 Full-Stack Web Developer">
+  <title>Vansh Tomar — VT-OS 3.0 Full-Stack Web Developer</title>
+  <defs>
+    <pattern id="hero-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.15" fill="#dfdfd5" />
+    </pattern>
+    <radialGradient id="hero-glow-light" cx="16%" cy="28%" r="58%">
+      <stop offset="0%" stop-color="#3d7a00" stop-opacity="0.10" />
+      <stop offset="65%" stop-color="#3d7a00" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#f6f6f1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hero-glow2-light" cx="86%" cy="74%" r="48%">
+      <stop offset="0%" stop-color="#3d7a00" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#f6f6f1" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="sweep-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3d7a00" stop-opacity="0" />
+      <stop offset="50%" stop-color="#3d7a00" stop-opacity="1" />
+      <stop offset="100%" stop-color="#3d7a00" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="term-top-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3d7a00" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#f4f4ee" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="hero-clip-light">
+      <rect x="1" y="1" width="858" height="308" rx="16" />
+    </clipPath>
+    </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    
+    @keyframes sweepX {
+      0%   { transform: translateX(-280px); opacity: 0; }
+      15%  { opacity: 1; }
+      85%  { opacity: 1; }
+      100% { transform: translateX(920px); opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50%      { opacity: 0.45; transform: scale(0.85); }
+    }
+    @keyframes ringExpand {
+      0%   { transform: scale(1); opacity: 0.65; }
+      100% { transform: scale(2.5); opacity: 0; }
+    }
+    @keyframes blink {
+      0%, 48%  { opacity: 1; }
+      52%, 100% { opacity: 0; }
+    }
+    @keyframes lineCycle1 {
+      0%, 5%    { opacity: 0.28; }
+      10%, 88%  { opacity: 1; }
+      95%, 100% { opacity: 0.28; }
+    }
+    @keyframes lineCycle2 {
+      0%, 18%   { opacity: 0.28; }
+      23%, 88%  { opacity: 1; }
+      95%, 100% { opacity: 0.28; }
+    }
+    @keyframes lineCycle3 {
+      0%, 31%   { opacity: 0.28; }
+      36%, 88%  { opacity: 1; }
+      95%, 100% { opacity: 0.28; }
+    }
+    @keyframes lineCycle4 {
+      0%, 44%   { opacity: 0.28; }
+      49%, 88%  { opacity: 1; }
+      95%, 100% { opacity: 0.28; }
+    }
+    @keyframes floatSoft {
+      0%, 100% { transform: translateY(0px); }
+      50%      { transform: translateY(-3px); }
+    }
+    .sweep { animation: sweepX 5.5s ease-in-out infinite; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out infinite; }
+    .ring  { transform-box: fill-box; transform-origin: center; animation: ringExpand 2.2s ease-out infinite; }
+    .cursor { animation: blink 1.05s steps(1, end) infinite; }
+    .t1 { animation: lineCycle1 9s ease-in-out infinite; }
+    .t2 { animation: lineCycle2 9s ease-in-out infinite; }
+    .t3 { animation: lineCycle3 9s ease-in-out infinite; }
+    .t4 { animation: lineCycle4 9s ease-in-out infinite; }
+    .float { animation: floatSoft 6s ease-in-out infinite; }
+    
+  </style>
+  
+    <g clip-path="url(#hero-clip-light)">
+      <rect x="0" y="0" width="860" height="310" fill="#f6f6f1" />
+      <rect x="0" y="0" width="860" height="310" fill="url(#hero-grid-light)" opacity="0.85" />
+      <rect x="0" y="0" width="860" height="310" fill="url(#hero-glow-light)" />
+      <rect x="0" y="0" width="860" height="310" fill="url(#hero-glow2-light)" />
+
+      <!-- Top OS bar -->
+      <rect x="0" y="0" width="860" height="42" fill="#ecece4" />
+      <line x1="0" y1="42" x2="860" y2="42" stroke="#e2e2d8" stroke-width="1" />
+
+      <!-- Animated top shimmer -->
+      <rect class="sweep" x="0" y="0" width="260" height="2.5" fill="url(#sweep-light)" />
+
+      <!-- Traffic lights -->
+      <circle cx="28" cy="21" r="5.5" fill="#e05249" />
+      <circle cx="47" cy="21" r="5.5" fill="#d99b1e" />
+      <circle cx="66" cy="21" r="5.5" fill="#2ca33d" />
+
+      <text x="86" y="25" class="mono" font-size="11.5" font-weight="600" fill="#52525b" letter-spacing="0.4">VT-OS 3.0 // vansh@noida:~</text>
+
+      <!-- Live Open to Work Badge -->
+      <g>
+        <rect x="698" y="9.5" width="136" height="23" rx="11.5" fill="#3d7a0014" stroke="#3d7a0048" stroke-width="1" />
+        <circle class="ring" cx="714" cy="21" r="3.6" fill="#3d7a00" />
+        <circle class="pulse" cx="714" cy="21" r="3.6" fill="#3d7a00" />
+        <text x="725" y="24.5" class="mono" font-size="9.8" font-weight="700" fill="#3d7a00" letter-spacing="0.7">OPEN TO WORK</text>
+      </g>
+
+      <!-- Left Identity Block -->
+      <text x="34" y="84" class="mono" font-size="10.5" font-weight="700" fill="#3d7a00" letter-spacing="1.6">PORTFOLIO &amp; ENGINEERING LAB</text>
+      <text x="32" y="138" class="sans" font-size="50" font-weight="800" fill="#0b0b0d" letter-spacing="-1.6">Vansh Tomar</text>
+
+      <text x="34" y="170" class="sans" font-size="20" font-weight="700" fill="#3d7a00" letter-spacing="-0.2">Full-Stack Web Developer</text>
+
+      <text x="34" y="198" class="sans" font-size="13.5" fill="#52525b">Crafting clean web apps, scalable REST APIs</text>
+      <text x="34" y="217" class="sans" font-size="13.5" fill="#52525b">&amp; high-craft interfaces that ship fast.</text>
+
+      
+        <g>
+          <rect x="34" y="236" width="104" height="28" rx="14" fill="#f1f1ea" stroke="#d6d6ca" stroke-width="1" />
+          <text x="86.0" y="254" text-anchor="middle" class="mono" font-size="10.2" font-weight="600" fill="#18181b">2x Internships</text>
+        </g>
+        <g>
+          <rect x="146" y="236" width="174" height="28" rx="14" fill="#f1f1ea" stroke="#d6d6ca" stroke-width="1" />
+          <text x="233.0" y="254" text-anchor="middle" class="mono" font-size="10.2" font-weight="600" fill="#18181b">Laravel · MERN · WordPress</text>
+        </g>
+        <g>
+          <rect x="328" y="236" width="96" height="28" rx="14" fill="#f1f1ea" stroke="#d6d6ca" stroke-width="1" />
+          <text x="376.0" y="254" text-anchor="middle" class="mono" font-size="10.2" font-weight="600" fill="#18181b">MCA @ AKTU</text>
+        </g>
+
+      <!-- Decorative subtle corner coords -->
+      <text x="34" y="290" class="mono" font-size="9.5" fill="#71717a" letter-spacing="0.6">28.5355° N, 77.3910° E  ·  NOIDA, IN  ·  @VANSHH</text>
+
+      <!-- Right Interactive Terminal Panel -->
+      <g class="float">
+        <rect x="470" y="66" width="358" height="214" rx="12" fill="#f4f4ee" stroke="#c4c4b6" stroke-width="1" />
+        <rect x="470" y="66" width="358" height="214" rx="12" fill="url(#term-top-light)" />
+        <line x1="470" y1="96" x2="828" y2="96" stroke="#e2e2d8" stroke-width="1" />
+        <text x="488" y="85" class="mono" font-size="10" font-weight="700" fill="#71717a" letter-spacing="0.8">TERMINAL // SESSION.SH</text>
+        <text x="810" y="85" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#3d7a00">zsh</text>
+
+        <g class="t1">
+          <text x="488" y="122" class="mono" font-size="11.5" font-weight="700" fill="#3d7a00">$</text>
+          <text x="502" y="122" class="mono" font-size="11.5" font-weight="600" fill="#0b0b0d">whoami</text>
+          <text x="502" y="140" class="mono" font-size="11" fill="#52525b">vansh-tomar (noida, in)</text>
+        </g>
+
+        <g class="t2">
+          <text x="488" y="164" class="mono" font-size="11.5" font-weight="700" fill="#3d7a00">$</text>
+          <text x="502" y="164" class="mono" font-size="11.5" font-weight="600" fill="#0b0b0d">stack --core</text>
+          <text x="502" y="182" class="mono" font-size="11" fill="#52525b">laravel · mern · rest-api · mysql</text>
+        </g>
+
+        <g class="t3">
+          <text x="488" y="206" class="mono" font-size="11.5" font-weight="700" fill="#3d7a00">$</text>
+          <text x="502" y="206" class="mono" font-size="11.5" font-weight="600" fill="#0b0b0d">experience</text>
+          <text x="502" y="224" class="mono" font-size="11" fill="#52525b">WeXR (6m) · OctaNet (2m)</text>
+        </g>
+
+        <g class="t4">
+          <text x="488" y="248" class="mono" font-size="11.5" font-weight="700" fill="#3d7a00">$</text>
+          <text x="502" y="248" class="mono" font-size="11.5" font-weight="600" fill="#0b0b0d">status</text>
+          <text x="556" y="248" class="mono" font-size="11" font-weight="700" fill="#3d7a00">ready_to_ship</text>
+          <rect class="cursor" x="652" y="237" width="8" height="13.5" rx="1.5" fill="#3d7a00" />
+        </g>
+      </g>
+    </g>
+
+    <!-- Crisp Outer Frame -->
+    <rect x="0.75" y="0.75" width="858.5" height="308.5" rx="16" fill="none" stroke="#c4c4b6" stroke-width="1.2" />
+    
+</svg>
